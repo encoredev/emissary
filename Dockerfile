@@ -1,5 +1,5 @@
 # syntax=docker/dockerfile:1.4
-FROM --platform=$BUILDPLATFORM golang:1.18 AS build
+FROM --platform=$BUILDPLATFORM golang:1.26.12 AS build
 WORKDIR /src
 
 # Copy over our mod and sum files, then run go mod download so we can cache the dependancies as three container layers
